@@ -1,0 +1,32 @@
+# PyTorch is pre-installed on most runpod images with matching CUDA wheels.
+# Uncomment only if your base image lacks it.
+# torch
+
+# Core HuggingFace stack
+transformers>=4.45
+accelerate
+qwen-omni-utils
+datasets
+bitsandbytes
+
+# Audio IO
+soundfile
+librosa
+
+# Data / numerics
+numpy
+pandas
+scikit-learn
+
+# Metrics
+jiwer
+sacrebleu
+
+# Prompt-level negative designer (ASR/S2TT)
+spacy
+nltk
+pypinyin
+
+# Misc
+tqdm
+typing_extensions

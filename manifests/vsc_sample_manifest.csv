@@ -1,0 +1,31 @@
+id,wav_path,label,spk_id
+f1349_1_sniff,audio_16k/f1349_1_sniff.wav,Sniff,f1349
+m2147_0_sigh,audio_16k/m2147_0_sigh.wav,Sigh,m2147
+m2447_0_sneeze,audio_16k/m2447_0_sneeze.wav,Sneeze,m2447
+m0420_0_sigh,audio_16k/m0420_0_sigh.wav,Sigh,m0420
+m0164_0_cough,audio_16k/m0164_0_cough.wav,Cough,m0164
+m2647_0_sigh,audio_16k/m2647_0_sigh.wav,Sigh,m2647
+f2293_1_laughter,audio_16k/f2293_1_laughter.wav,Laughter,f2293
+f3019_0_laughter,audio_16k/f3019_0_laughter.wav,Laughter,f3019
+f1878_0_cough,audio_16k/f1878_0_cough.wav,Cough,f1878
+m0874_0_throatclearing,audio_16k/m0874_0_throatclearing.wav,Throat clearing,m0874
+m0282_0_laughter,audio_16k/m0282_0_laughter.wav,Laughter,m0282
+f2323_0_throatclearing,audio_16k/f2323_0_throatclearing.wav,Throat clearing,f2323
+f2680_0_sneeze,audio_16k/f2680_0_sneeze.wav,Sneeze,f2680
+m0430_0_sniff,audio_16k/m0430_0_sniff.wav,Sniff,m0430
+m1532_0_sigh,audio_16k/m1532_0_sigh.wav,Sigh,m1532
+f1480_0_cough,audio_16k/f1480_0_cough.wav,Cough,f1480
+f3061_0_sigh,audio_16k/f3061_0_sigh.wav,Sigh,f3061
+m0855_0_cough,audio_16k/m0855_0_cough.wav,Cough,m0855
+m2583_0_sniff,audio_16k/m2583_0_sniff.wav,Sniff,m2583
+f1154_0_cough,audio_16k/f1154_0_cough.wav,Cough,f1154
+m0175_0_throatclearing,audio_16k/m0175_0_throatclearing.wav,Throat clearing,m0175
+f0607_1_throatclearing,audio_16k/f0607_1_throatclearing.wav,Throat clearing,f0607
+m1442_0_sniff,audio_16k/m1442_0_sniff.wav,Sniff,m1442
+f1957_2_throatclearing,audio_16k/f1957_2_throatclearing.wav,Throat clearing,f1957
+f1921_0_laughter,audio_16k/f1921_0_laughter.wav,Laughter,f1921
+m2345_0_sniff,audio_16k/m2345_0_sniff.wav,Sniff,m2345
+f1691_0_sneeze,audio_16k/f1691_0_sneeze.wav,Sneeze,f1691
+f0165_0_sneeze,audio_16k/f0165_0_sneeze.wav,Sneeze,f0165
+f1796_0_laughter,audio_16k/f1796_0_laughter.wav,Laughter,f1796
+m1012_0_sneeze,audio_16k/m1012_0_sneeze.wav,Sneeze,m1012

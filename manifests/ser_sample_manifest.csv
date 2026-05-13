@@ -1,0 +1,36 @@
+id,Sr No.,Utterance,Speaker,Emotion,Sentiment,Dialogue_ID,Utterance_ID,Season,Episode,StartTime,EndTime,wav_path
+dia4_utt5,50,Oh my God! I overslept! I was supposed to be on the set a half an hour ago! I gotta get out of here!,Joey,fear,negative,4,5,4,14,"00:08:52,532","00:08:58,328",test/test_wav/dia4_utt5.wav
+dia8_utt0,75,"Oh, Bob, he was nothing compared to you. I had to bite my lip to keep from screaming your name.",Jade,sadness,negative,8,0,2,5,"00:16:47,631","00:16:57,223",test/test_wav/dia8_utt0.wav
+dia9_utt0,82,Coming through!  Oh! Coming through!  Oh! Hello! Hi!  No! Right! Coming through!,Phoebe,fear,negative,9,0,6,18,"00:05:02,927","00:05:08,724",test/test_wav/dia9_utt0.wav
+dia12_utt4,115,"Well, why dont you tell her to stop being silly!",Chandler,anger,negative,12,4,6,3,"0:12:58,073","0:13:00,407",test/test_wav/dia12_utt4.wav
+dia12_utt11,122,Love is the best medicine.,Monica,joy,positive,12,11,6,3,"0:13:40,319","0:13:41,911",test/test_wav/dia12_utt11.wav
+dia17_utt17,189,Monica kinda trusted me with something and she shouldnt have!,Phoebe,fear,negative,17,17,3,7,"00:14:14,270","00:14:18,147",test/test_wav/dia17_utt17.wav
+dia45_utt6,443,"Oh but Mon, if you touch my guitar again Ill have to pound on you for a little bit.",Phoebe,anger,negative,45,6,7,1,"00:10:26,959","00:10:31,546",test/test_wav/dia45_utt6.wav
+dia57_utt5,563,But you will always be the guy who peed on me.,Monica,disgust,negative,57,5,4,1,"00:22:29,848","00:22:32,683",test/test_wav/dia57_utt5.wav
+dia58_utt2,566,Let me tell you about this chick I scored with last night! Oh no wait a minute that was you!,Chandler,joy,positive,58,2,6,16,"00:14:33,873","00:14:41,379",test/test_wav/dia58_utt2.wav
+dia65_utt3,618,No way are you cool enough to pull of Clint.,Joey,disgust,negative,65,3,4,18,"00:17:30,466","00:17:33,551",test/test_wav/dia65_utt3.wav
+dia85_utt4,804,Why did I have to start working out again?,Joey,disgust,negative,85,4,6,4,"00:10:36,177","00:10:39,054",test/test_wav/dia85_utt4.wav
+dia95_utt17,882,"Umm, see, I was thinking maybe you two could switch apartments because Phoebe's more our kind of people.",Steve,fear,negative,95,17,5,15,"00:13:44,031","00:13:49,369",test/test_wav/dia95_utt17.wav
+dia97_utt8,916,Uh-oh!,Joey,fear,negative,97,8,5,22,"0:21:07,224","0:21:07,776",test/test_wav/dia97_utt8.wav
+dia98_utt2,922,"Wow, you guys, this is big.",Rachel,surprise,positive,98,2,1,7,"00:01:51,277","00:01:53,278",test/test_wav/dia98_utt2.wav
+dia98_utt7,927,Eligible looters?,Monica,anger,negative,98,7,1,7,"0:02:00,787","0:02:02,771",test/test_wav/dia98_utt7.wav
+dia103_utt3,979,"Sure. What? About uh, you showering with your mom?",Joey,surprise,negative,103,3,8,4,"00:07:00,336","00:07:06,425",test/test_wav/dia103_utt3.wav
+dia107_utt1,993,Hmm?,Ross,neutral,neutral,107,1,3,1,"00:05:51,434","00:05:52,434",test/test_wav/dia107_utt1.wav
+dia111_utt6,1039,Really stupid.,Mrs. Bing,sadness,negative,111,6,1,11,"0:19:48,563","0:19:50,244",test/test_wav/dia111_utt6.wav
+dia111_utt10,1043,Yeah. No. No...,Chandler,anger,negative,111,10,1,11,"00:20:03,785","00:20:06,495",test/test_wav/dia111_utt10.wav
+dia115_utt3,1097,Shielding your face and shrieking like a girl... is not a backhand.,Ross,disgust,negative,115,3,3,10,"00:01:49,901","00:01:55,364",test/test_wav/dia115_utt3.wav
+dia145_utt3,1424,Yeah?,Gary,surprise,positive,145,3,5,21,"0:06:04,197","0:06:04,667",test/test_wav/dia145_utt3.wav
+dia174_utt8,1730,Whos that?,Ross,surprise,negative,174,8,3,15,"00:18:02,998","00:18:04,040",test/test_wav/dia174_utt8.wav
+dia178_utt2,1771,"Nope, sound like me. Pheebs, its going great. Look at Chandler with little baby girl Chandler.",Monica,joy,positive,178,2,6,5,"00:05:37,795","00:05:43,633",test/test_wav/dia178_utt2.wav
+dia191_utt5,1905,"Do you remember when you first came here, how you spent two weeks getting trained by another waitress?",Gunther,neutral,neutral,191,5,3,10,"00:00:14,180","00:00:18,183",test/test_wav/dia191_utt5.wav
+dia198_utt7,1976,"You gotta make sure that when Paolo walks out of there, the first guy Rachel sees is you, She's gotta know that you're everything he's not!",Joey,joy,positive,198,7,1,12,"00:17:26,462","00:17:32,842",test/test_wav/dia198_utt7.wav
+dia208_utt6,2080,"Rach come on, what?",Joey,neutral,neutral,208,6,8,24,"0:19:08,344","0:19:10,022",test/test_wav/dia208_utt6.wav
+dia214_utt5,2135,"I mean, yknow, Im not really that comfortable dancing with a We-he!!",Joey,joy,positive,214,5,4,4,"00:14:47,636","00:14:50,889",test/test_wav/dia214_utt5.wav
+dia217_utt1,2161,Why are we in bed together?,Ross,surprise,negative,217,1,6,1,"00:02:48,668","00:02:50,127",test/test_wav/dia217_utt1.wav
+dia230_utt8,2267,Ewww!,Phoebe,disgust,negative,230,8,2,1,"00:10:54,278","00:10:55,962",test/test_wav/dia230_utt8.wav
+dia244_utt4,2419,"Im never gonna find a roommate, ever.",Chandler,sadness,negative,244,4,3,6,"00:02:41,119","00:02:43,829",test/test_wav/dia244_utt4.wav
+dia252_utt9,2496,If you bring this up now youre gonna wreck the best thing that even happened to you.,Chandler,neutral,neutral,252,9,4,1,"00:12:11,355","00:12:14,357",test/test_wav/dia252_utt9.wav
+dia259_utt15,2581,Is not.,Chandler,anger,negative,259,15,6,12,"0:17:33,657","0:17:34,806",test/test_wav/dia259_utt15.wav
+dia268_utt9,2678,"So, keep having sex on a regular basis.",Doctor Connelly,neutral,neutral,268,9,9,22,"0:03:27,262","0:03:29,180",test/test_wav/dia268_utt9.wav
+dia277_utt0,2731,Whats the matter?,Monica,sadness,negative,277,0,1,2,"00:00:04,546","00:00:07,214",test/test_wav/dia277_utt0.wav
+dia278_utt8,2740,"I dont know what it is, I just cant take a good picture.",Chandler,sadness,negative,278,8,7,5,"00:00:35,368","00:00:38,078",test/test_wav/dia278_utt8.wav

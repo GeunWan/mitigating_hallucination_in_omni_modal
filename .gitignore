@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS cruft
+.DS_Store
+Thumbs.db
+**/.DS_Store
+**/__MACOSX/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Original dataset
+data/asr_s2tt_wav/
+data/ser_vsc_wav/
+
+# --- Runtime outputs ---
+datasets/
+datasets.tar.gz
+datasets.zip
+
+sweep.log
+nohup.out
+
+# HuggingFace / torch caches
+.cache/
+.huggingface/
+hf_cache/
+torch_cache/
