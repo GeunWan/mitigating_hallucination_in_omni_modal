@@ -150,7 +150,7 @@ python -m src.cli.run_inference --task ser --strategy zero_shot --k-shots 0 --se
 python -m src.cli.run_inference --task vsc --strategy zero_shot --k-shots 0 --seed 42
 ```
 
-### 3. Validate Negative Inputs
+### 3. Run Negative Inputs
 
 ```bash
 # Text modality: Bias Label Collapse (requires k-shots)
@@ -173,11 +173,21 @@ python -m src.cli.run_inference --task vsc --strategy bias_label_collapse --k-sh
 python -m src.cli.run_inference --task ser --strategy temporal_shuffling --k-shots 0 --alpha 1.9 --seed 42
 python -m src.cli.run_inference --task vsc --strategy highpass_tilt --k-shots 0 --alpha 1.8 --seed 42
 ```
+### 5. Evaluate results
+```bash
+# Evaluate baseline
+python src/evaluate/evaluate_baseline.py --dir results/ser_results --type ser
+python src/evaluate/evaluate_baseline.py --dir results/vsc_results --type vsc
+
+# Evaluate contrastive decoding
+python src/evaluate/evaluate_ser_cd.py --strategy temporal_shuffling
+python src/evaluate/evaluate_vsc_cd.py --strategy bias_label_collapse
+```
 
 ### Tips
 Using Automation Scripts > For automated execution and evaluation, you can also use the shell scripts provided in the scripts/ directory.
 
-```
+```bash
 # Runs inference for baseline and single negative strategies.
 bash scripts/run_task.sh 
 
