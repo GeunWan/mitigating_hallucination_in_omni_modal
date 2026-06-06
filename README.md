@@ -134,9 +134,9 @@ Download the pre-processed evaluation data from the [Google Drive link](https://
 ```
 datasets/
 ├── ser/          # SER task samples
-|   ├── negative
-|   ├── positive
-|   └── sample_manifest.csv
+│   ├── negative
+│   ├── positive
+│   └── sample_manifest.csv
 └── vsc/    # VSC task samples
     ├── negative
     ├── positive
